@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Fortæller søgemaskiner hvilke sider der findes.
+     Tilføj nye sider her, efterhånden som de kommer til. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://estridpagels.dk/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://estridpagels.dk/kontakt.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://estridpagels.dk/brug-af-teksten.html</loc>
+    <priority>0.3</priority>
+  </url>
+</urlset>
